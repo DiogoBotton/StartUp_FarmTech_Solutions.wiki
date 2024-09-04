@@ -11,11 +11,11 @@ Você e seu grupo estão na Startup FarmTech Solutions, trabalhando na equipe de
 
 A FarmTech Solutions fechou um contrato com uma fazenda que investe em inovação e tecnologia para aumentar sua produtividade e pretende migrar para a Agricultura Digital. E para atender esse importante cliente, a FarmTech vai começar a pôr a mão na massa, desenvolvendo uma aplicação em Python que tenha:
 
-**a. O projeto em Python deve dar suporte a 2 tipos de culturas. O grupo vai decidir quais culturas trabalhar. Pense nas principais culturas do seu estado.**
+### **a. O projeto em Python deve dar suporte a 2 tipos de culturas. O grupo vai decidir quais culturas trabalhar. Pense nas principais culturas do seu estado.**
 
 Estados Minas Gerais e São Paulo, culturas escolhidas soja e café
 
-**b. Cálculo de área de plantio para cada cultura. O grupo decide qual tipo de figura geométrica deve-se calcular como área plantada para cada tipo de cultura;**
+### **b. Cálculo de área de plantio para cada cultura. O grupo decide qual tipo de figura geométrica deve-se calcular como área plantada para cada tipo de cultura;**
 
 Figura escolhida retângulo
 Definimos calculo de área total, área útil 
@@ -31,11 +31,14 @@ Calculo para ruas e linhas
 * Largura da rua: 3,0 a 4,0 metros - utilizamos 3,5 metros
 
 
-**c. Cálculo do manejo de insumos. O grupo escolhe o tipo de cultura, o produto e a quantidade necessária, como por exemplo, aplicar fosfato no café e pulverizar 500 mL/metro com o trator. Quantas ruas a lavoura têm? E assim, quantos litros serão necessários?**
+### **c. Cálculo do manejo de insumos. O grupo escolhe o tipo de cultura, o produto e a quantidade necessária, como por exemplo, aplicar fosfato no café e pulverizar 500 mL/metro com o trator. Quantas ruas a lavoura têm? E assim, quantos litros serão necessários?**
+Insumos escolhidos
+* adubo nitrogenado
+* sementes
 
-d. Os dados devem estar organizados em vetores;
+### **d. Os dados devem estar organizados em vetores;**
 
-e. A aplicação em Python precisa ter menu de opções para:
+**### e. A aplicação em Python precisa ter menu de opções para:**
 
 * Entrada de dados (entrada dos dados para realizar os cálculos);
 * Saída de dados (como impressões de dados no terminal);
