@@ -19,14 +19,17 @@ Estados Minas Gerais e São Paulo, culturas escolhidas soja e café
 
 Figura escolhida retângulo
 Definimos calculo de área total, área útil 
+
 Calculo para ruas e linhas 
 
 Soja:
 Espaçamento entre linhas: 0,50 a 0,70 metros - utilizamos 0,60 metros
+
 Largura da rua: 3,0 a 4,0 metros -utilizamos 3,5 metros
 
 Café:
 Espaçamento entre linhas: 0,80 a 1,20 metros - utilizamos 1,0 metros
+
 Largura da rua: 3,0 a 4,0 metros - utilizamos 3,5 metros
 
 
